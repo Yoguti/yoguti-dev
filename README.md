@@ -1,3 +1,4 @@
+```text
 website/
 |
 |-- README.md                     # Project overview, setup instructions and architecture
@@ -41,16 +42,16 @@ website/
 |
 |-- soup/                         # Everything related to the Soup worldbuilding project
 |   |
-|   |-- world/                    # The editable world data (acts as the database)
+|   |-- world/                    # Editable world data (acts as the database)
 |   |   |
 |   |   |-- map.png               # Static fantasy map artwork
 |   |   |                           # The visual background; never edited by users
 |   |   |
 |   |   |-- regions.svg           # Transparent clickable region overlay
-|   |   |                           # Defines region boundaries and click areas
+|   |   |                           # Defines region click/hover areas
 |   |   |
-|   |   |-- regions.json          # Global list of regions and their IDs
-|   |   |                           # Links map regions to their content folders
+|   |   |-- regions.json          # Global region index
+|   |   |                           # Maps region IDs to their content folders
 |   |   |
 |   |   |-- regions/              # One folder per predefined region
 |   |   |   |
@@ -72,13 +73,12 @@ website/
 |   |   `-- assets/               # General world assets (icons, textures, overlays)
 |   |
 |   |-- schema/                   # File format definitions and validation schemas
-|   |                               # Ensures region.json and world files stay consistent
+|   |                               # Ensures world files remain consistent
 |   |
 |   |-- docs/                     # Technical documentation and contributor guides
-|   |                               # Explains editing rules and project structure
 |   |
 |   `-- tools/                    # Offline utilities
-|                                   # Validation scripts, import/export tools, converters
+|                                   # Validation scripts, converters, maintenance tools
 |
 `-- .github/                      # GitHub-specific configuration
     |
@@ -87,6 +87,7 @@ website/
     |
     |-- ISSUE_TEMPLATE/           # Templates for bug reports and feature requests
     |
-    |-- PULL_REQUEST_TEMPLATE.md  # Template shown when contributors open Pull Requests
+    |-- PULL_REQUEST_TEMPLATE.md  # Template for contributor pull requests
     |
-    `-- CODEOWNERS                # Defines who reviews changes to specific files
+    `-- CODEOWNERS                # Defines reviewers for specific files
+```
