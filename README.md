@@ -1,4 +1,3 @@
-```text
 website/
 |
 |-- README.md                     # Project overview, setup instructions and architecture
@@ -29,53 +28,65 @@ website/
 |   |   |
 |   |   `-- soup/                 # Interactive worldbuilding application
 |   |       |
-|   |       |-- index.html        # Main application page
-|   |       |-- css/              # Styles specific to Soup
-|   |       |-- js/               # Frontend logic (map, editor, GitHub API, UI...)
-|   |       |-- images/           # UI graphics and static assets
-|   |       `-- icons/            # Toolbar and interface icons
+|   |       |-- index.html        # Main Soup application page
+|   |       |-- css/              # Soup-specific styling
+|   |       |-- js/               # Application logic (map interaction, editor, GitHub API)
+|   |       |-- images/           # UI images and static assets
+|   |       `-- icons/            # Interface icons and buttons
 |   |
 |   `-- shared/                   # Assets shared by the entire website
-|       |-- css/                  # Global styles
+|       |-- css/                  # Global website styles
 |       |-- js/                   # Shared utility scripts
 |       `-- fonts/                # Website fonts
 |
-|-- soup/                         # Everything related to the Soup project
+|-- soup/                         # Everything related to the Soup worldbuilding project
 |   |
-|   |-- world/                    # The editable world (the "database")
+|   |-- world/                    # The editable world data (acts as the database)
 |   |   |
-|   |   |-- map.json              # Global map configuration and list of all regions
+|   |   |-- map.png               # Static fantasy map artwork
+|   |   |                           # The visual background; never edited by users
 |   |   |
-|   |   |-- maps/                 # Background maps (political, terrain, climate...)
+|   |   |-- regions.svg           # Transparent clickable region overlay
+|   |   |                           # Defines region boundaries and click areas
 |   |   |
-|   |   |-- regions/              # One folder per region
+|   |   |-- regions.json          # Global list of regions and their IDs
+|   |   |                           # Links map regions to their content folders
+|   |   |
+|   |   |-- regions/              # One folder per predefined region
 |   |   |   |
 |   |   |   |-- empire/
-|   |   |   |   |-- region.json   # Metadata (owner, collaborators, polygon, colors...)
-|   |   |   |   |-- page.md       # Region lore written in Markdown
-|   |   |   |   `-- images/       # Images belonging only to this region
+|   |   |   |   |-- region.json   # Region metadata (owner, collaborators, settings)
+|   |   |   |   |-- page.md       # Region lore/content written in Markdown
+|   |   |   |   `-- images/       # Images used inside this region's page
 |   |   |   |
 |   |   |   |-- forest/
+|   |   |   |   |-- region.json
+|   |   |   |   |-- page.md
+|   |   |   |   `-- images/
+|   |   |   |
 |   |   |   |-- mountains/
 |   |   |   `-- ...
 |   |   |
-|   |   |-- shared-images/        # Images used by multiple regions
+|   |   |-- shared-images/        # Images referenced by multiple regions
 |   |   |
-|   |   `-- assets/               # Miscellaneous world assets (overlays, textures, icons...)
+|   |   `-- assets/               # General world assets (icons, textures, overlays)
 |   |
-|   |-- schema/                   # JSON schemas and file format specifications
+|   |-- schema/                   # File format definitions and validation schemas
+|   |                               # Ensures region.json and world files stay consistent
 |   |
-|   |-- docs/                     # Technical documentation and design notes
+|   |-- docs/                     # Technical documentation and contributor guides
+|   |                               # Explains editing rules and project structure
 |   |
-|   `-- tools/                    # Offline scripts for validation, conversion and maintenance
+|   `-- tools/                    # Offline utilities
+|                                   # Validation scripts, import/export tools, converters
 |
 `-- .github/                      # GitHub-specific configuration
     |
-    |-- workflows/                # GitHub Actions (deploy website, validate world...)
+    |-- workflows/                # GitHub Actions
+    |                               # Deployment, validation, automated checks
     |
     |-- ISSUE_TEMPLATE/           # Templates for bug reports and feature requests
     |
     |-- PULL_REQUEST_TEMPLATE.md  # Template shown when contributors open Pull Requests
     |
-    `-- CODEOWNERS                # Defines who reviews changes to files/directories
-```
+    `-- CODEOWNERS                # Defines who reviews changes to specific files
