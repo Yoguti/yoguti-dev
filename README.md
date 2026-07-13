@@ -1,3 +1,5 @@
+Adicionar uma seção de source também (https://github.com/Yoguti/duri/tree/master, https://github.com/Yoguti/obsidian-vaults, https://github.com/Yoguti/ideias-rpg)
+
 ```text
 website/
 |
